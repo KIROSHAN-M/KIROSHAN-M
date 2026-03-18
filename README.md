@@ -59,10 +59,10 @@
 
 <h2 style="color:#F77F00; animation: fadeIn 1s ease-in-out;">🛠️ Projects </h2>
 
-- 🎨 **Style Transfer using Deep Learning (CNN)**  
-- 🧠 **Face Recognition using OpenCV**  
-- 🛍️ **Online Shopping Website (Full Stack)**  
-- 🌐 **Personal Portfolio Website**  
+- 🫁 **Lung Abnormalities Detection using Deep Learning**  
+- 🧬 **Fatty Liver Analysis**  
+- 🌍 **Virtual Cultural Tour Platform using 360° Rotation**  
+- 💧 **Smart Rainwater Harvesting Management System**   
 
 ---
 
